@@ -54,7 +54,7 @@
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=dakelong&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=dakelong&theme=tokyonight&row=1&column=6&no-frame=true&no-bg=true" alt="Trophies"/>
+
 
 </div>
 
@@ -62,7 +62,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dakelong&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph"/>
+<img src="https://ghchart.rshah.org/7aa2f7/dakelong" width="100%" alt="Activity graph"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dakelong/dakelong/output/github-contribution-grid-snake-dark.svg"/>
