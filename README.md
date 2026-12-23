@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:7aa2f7&height=220&section=header&text=Dakelong&fontSize=72&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=AI%20Agent%20%C2%B7%20AI%20%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91%20%C2%B7%20%E7%94%9F%E7%89%A9%E5%8C%BB%E5%AD%A6%E5%B7%A5%E7%A8%8B&descAlignY=58&descSize=18" width="100%" alt="Dakelong header"/>
+<img src="./assets/header.svg" width="100%" alt="Dakelong"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF+Dakelong+%F0%9F%91%8B;%E6%AD%A3%E5%9C%A8%E6%8E%A2%E7%B4%A2+AI+Agent+%E4%B8%8E+AI+%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91;%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0+%C2%B7+%E5%88%86%E4%BA%AB+%C2%B7+%E5%88%9B%E9%80%A0+%F0%9F%9A%80" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF+Dakelong+%F0%9F%91%8B;%E6%8E%A2%E7%B4%A2+%C2%B7+%E5%AD%A6%E4%B9%A0+%C2%B7+%E5%88%9B%E9%80%A0;%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84+GitHub+%E4%B8%BB%E9%A1%B5+%F0%9F%9A%80" alt="Typing SVG"/></a>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=dakelong&style=flat-square&color=7aa2f7&label=Profile+Views" alt="Profile views"/>
