@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Dakelong">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070f"/>
+      <stop offset="0.55" stop-color="#0a1024"/>
+      <stop offset="1" stop-color="#101a3a"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e6edff"/>
+      <stop offset="0.45" stop-color="#7aa2f7"/>
+      <stop offset="0.75" stop-color="#bb9af7"/>
+      <stop offset="1" stop-color="#7dcfff"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa2f7" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7dcfff"/>
+      <stop offset="1" stop-color="#bb9af7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7aa2f7" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <g fill="none" stroke="#7aa2f7" stroke-opacity="0.45" stroke-width="1.6">
+    <path d="M0 70 H210 L250 110 H430"/>
+    <path d="M0 255 H170 L215 210 H390"/>
+    <path d="M1200 60 H985 L940 105 H770"/>
+    <path d="M1200 262 H1020 L975 217 H810"/>
+    <path d="M120 0 V95 L165 140"/>
+    <path d="M1080 320 V225 L1035 180"/>
+  </g>
+  <g fill="#7dcfff" filter="url(#glow)">
+    <circle cx="210" cy="70" r="4"/><circle cx="430" cy="110" r="4"/>
+    <circle cx="170" cy="255" r="4"/><circle cx="390" cy="210" r="4"/>
+    <circle cx="985" cy="60" r="4"/><circle cx="770" cy="105" r="4"/>
+    <circle cx="1020" cy="262" r="4"/><circle cx="810" cy="217" r="4"/>
+    <circle cx="120" cy="95" r="3.5"/><circle cx="1080" cy="225" r="3.5"/>
+  </g>
+  <g fill="none" stroke="#7dcfff" stroke-opacity="0.8" stroke-width="2.5">
+    <path d="M28 58 V28 H58"/>
+    <path d="M1142 28 H1172 V58"/>
+    <path d="M28 262 V292 H58"/>
+    <path d="M1142 292 H1172 V262"/>
+  </g>
+  <text x="600" y="82" text-anchor="middle" font-family="'Fira Code',Consolas,monospace" font-size="19" fill="#7dcfff" letter-spacing="3">&gt;_ HELLO, WORLD</text>
+  <text x="600" y="178" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="96" font-weight="800" letter-spacing="2" fill="url(#title)" filter="url(#glow)">Dakelong</text>
+  <rect x="420" y="205" width="360" height="2.5" rx="1.25" fill="url(#line)"/>
+  <circle cx="600" cy="206" r="5" fill="#bb9af7" filter="url(#glow)"/>
+  <text x="600" y="248" text-anchor="middle" font-family="'Fira Code',Consolas,monospace" font-size="20" fill="#a9b1d6" letter-spacing="8">BUILD · LEARN · CREATE</text>
+  <rect x="0" y="0" width="1200" height="2" fill="#7dcfff" opacity="0.25">
+    <animate attributeName="y" values="0;318;0" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0" dur="9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
